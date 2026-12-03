@@ -302,7 +302,7 @@
     <!-- ═══════════════ HEADER ═══════════════ -->
     <div class="header">
         <h1>Darryl Zorrilla</h1>
-        <div class="subtitle">Senior Full-Stack &amp; Mobile Engineer</div>
+        <div class="subtitle">Lead Full-Stack &amp; Mobile Engineer</div>
         <div class="contact-row">
             Los Angeles, CA
             <span>·</span>
@@ -317,7 +317,7 @@
     <!-- ═══════════════ SUMMARY ═══════════════ -->
     <div class="section-title">Summary</div>
     <div class="summary">
-        Full-stack engineer with 15+ years shipping production software and 15+ launched applications. Architect end-to-end consumer products—from native iOS and React Native apps to NestJS APIs, real-time systems, AI pipelines, and cloud infrastructure. Progressed from iOS developer to lead engineer at ISBX, owning product lifecycles for clients including <strong>Apple (Beats by Dre)</strong>, <strong>Red Bull</strong>, and <strong>OjO Electric</strong>. Proven ability to take products from concept through mobile, backend, CMS, infrastructure, and production launch.
+        Lead full-stack and mobile engineer with 12+ years shipping production software and 15+ launched apps for clients including <strong>Apple (Beats by Dre)</strong>, <strong>Red Bull</strong>, and <strong>OjO Electric</strong>. Owns products end to end: native iOS and React Native apps, NestJS APIs, real-time systems, and Terraform-managed AWS. Currently lead engineer on <strong>Schoolyard Social</strong>, a white-label competition platform that grew <strong>6.5x in 2026</strong> to <strong>14k+ users</strong> across <strong>150+ partner sites</strong>. Mentors engineers through code review, feature design, and sprint planning.
     </div>
 
     <!-- ═══════════════ EXPERIENCE ═══════════════ -->
@@ -330,11 +330,12 @@
     </div>
     <div class="role-title">Promoted to lead full-stack engineering across mobile, API, and infrastructure.</div>
     <ul class="role-bullets">
-        <li>Architect and deliver <strong>3 greenfield products simultaneously</strong> (Schoolyard Social, ScareScore, FriendlyBet), each with a React Native app, NestJS API, React CMS, and Terraform-managed AWS infrastructure.</li>
-        <li>Designed a <strong>real-time competition engine</strong> with scheduling, brackets, round robins, WebSocket scoring, and leaderboards for Schoolyard Social, now supporting 500+ tournaments and 10,000+ players across nine sports.</li>
-        <li>Built end-to-end <strong>Stripe payment and subscription billing</strong> systems across multiple products, handling recurring revenue, refunds, and webhook event processing.</li>
-        <li>Established <strong>monorepo architecture patterns</strong> and CI/CD pipelines that reduced deployment time and enabled shared code across mobile, web, and API packages.</li>
-        <li>Define technical roadmaps, lead sprint planning, conduct code reviews, and mentor a team of 3–5 engineers.</li>
+        <li>Architect and deliver <strong>3 greenfield products simultaneously</strong> (Schoolyard Social, ScareScore, FriendlyBet), each with a React Native app, NestJS API, React CMS, Stripe billing, and Terraform-managed AWS infrastructure.</li>
+        <li>Lead engineer on Schoolyard Social, scaling it from launch to <strong>14k+ users, 27k+ event sign-ups, and 18k+ matches</strong> (<strong>6.5x user growth</strong> and <strong>~13x quarterly sign-ups</strong> in 2026). Integrated Stripe, PlayByPoint (OAuth and webhooks), DUPR/WPR ratings, and Twilio.</li>
+        <li>Designed the <strong>multi-tenant white-label architecture</strong> and an embeddable TypeScript SDK, launching <strong>150+ branded partner and club sites in 6 months</strong>.</li>
+        <li>Designed a <strong>competition engine with 19 formats</strong> (brackets with consolation draws, round robin into playoffs, ladders, leagues) with live scoring and leaderboards, powering <strong>3,000+ events</strong> across nine sports.</li>
+        <li>Own the <strong>AWS infrastructure and CI/CD</strong> (ECS, RDS, EventBridge, Secrets Manager, Terraform, Bitbucket Pipelines). <strong>Cut production deploy time in half (26 &rarr; 13 min median)</strong> with zero timeout failures since, and traced <strong>28% of API load</strong> to a single polling endpoint through production profiling.</li>
+        <li>Define technical roadmaps, lead sprint planning, <strong>review pull requests</strong>, and <strong>mentor a team of 3–5 engineers</strong> from feature design to release.</li>
     </ul>
 
     <!-- Role 2 -->
@@ -364,16 +365,6 @@
         <li>Led development of <strong>Ribbon</strong>, a long-running event ticketing platform encompassing native iOS, React CMS, API services, and mobile applications.</li>
     </ul>
 
-    <!-- Role 4 -->
-    <div class="role-header">
-        <h3>Freelance Web Developer &amp; Designer</h3>
-        <div class="dates">2010 – 2013</div>
-    </div>
-    <div class="role-title">Independent — Designed and built custom websites for local businesses.</div>
-    <ul class="role-bullets">
-        <li>Delivered full-stack web solutions for small business clients, establishing core skills in HTML/CSS/JS, UX design, and client communication.</li>
-    </ul>
-
     <!-- ═══════════════ ADDITIONAL PROJECTS ═══════════════ -->
     <div class="section-title">Additional Projects</div>
     <div class="additional-projects">
@@ -394,22 +385,25 @@
     <div class="section-title">Technical Skills</div>
     <div class="skills-grid">
         <div class="skill-label">Languages</div>
-        <div class="skill-value">TypeScript, JavaScript, Swift, SwiftUI, Objective-C, Python, GraphQL, HTML/CSS</div>
+        <div class="skill-value">TypeScript, JavaScript, Swift, SwiftUI, Objective-C, Python, SQL, GraphQL, HTML/CSS</div>
 
         <div class="skill-label">Frameworks</div>
-        <div class="skill-value">React, React Native, Expo, Next.js, NestJS, Node.js, Loopback, gRPC, WebSockets, WebRTC</div>
+        <div class="skill-value">React, React Native, Expo, Next.js, NestJS, Node.js, TypeORM, LoopBack, gRPC, WebSockets, WebRTC</div>
 
         <div class="skill-label">Cloud &amp; Infra</div>
-        <div class="skill-value">AWS (S3, CloudFront, EC2, Lambda), GCP, Cloudflare Pages/R2, Terraform, Docker, Firebase, CI/CD</div>
+        <div class="skill-value">AWS (ECS, RDS, ALB, EventBridge, Secrets Manager, S3, CloudFront, EC2, Lambda), Terraform, Docker, GCP, Cloudflare, Firebase, CI/CD</div>
 
         <div class="skill-label">Databases</div>
-        <div class="skill-value">PostgreSQL, MySQL, Redis, TypeORM, Database Design &amp; Optimization</div>
+        <div class="skill-value">PostgreSQL, MySQL, Redis, Database Design &amp; Optimization</div>
+
+        <div class="skill-label">Testing</div>
+        <div class="skill-value">Jest, Playwright, Maestro, Vitest</div>
 
         <div class="skill-label">Integrations</div>
-        <div class="skill-value">Google Gemini, Google Places, HealthKit, Stripe, Plaid, Twilio, SendGrid, Google Maps, Apple Maps</div>
+        <div class="skill-value">Stripe, PlayByPoint, DUPR, Twilio, Plaid, SendGrid, Google Gemini, Google Places, HealthKit, Google Maps, Apple Maps</div>
 
         <div class="skill-label">DevOps</div>
-        <div class="skill-value">App Store &amp; Google Play Deployment, Push Notifications, Analytics, API &amp; Web Deployments</div>
+        <div class="skill-value">App Store &amp; Google Play Deployment, Bitbucket Pipelines, EAS Build, Push Notifications, Analytics</div>
     </div>
 
     <!-- ═══════════════ EDUCATION ═══════════════ -->
